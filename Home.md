@@ -9,8 +9,8 @@ The MQ-3 alcohol sensor is a semiconductor sensor that detects the presence of a
 - Operating Temperature: -10°C to +50°C
 - Detection Range: 0.04 - 4mg/L
 
-## Problems
-- 
+## Problems when interfacing
+- Setting the threshold value at a high enough value to allow for reset back to the off state. 
 
 ## Pinout
 1. A0: Analog output
@@ -29,11 +29,11 @@ The MQ-3 alcohol sensor is a semiconductor sensor that detects the presence of a
 # TCS3200 Color Sensor Module
 
 ## Introduction
-The TCS3200 color sensor module is a versatile color sensing device capable of detecting a wide range of colors. It is commonly used in color detection, sorting, and identification applications.
-
+The TCS3200 color sensor module is a color sensing device capable of detecting a wide range of colors. It is commonly used in color detection, sorting, and identification applications.
 
 ## Problems
--
+- Red light is much more dominant than the other two colors, so to balance this out I had to crate threshold values for each color specifically. 
+- To find these values I tested multiple ranges to pinpoint the value for normal room light so all three of the LED's were off in normal room light. 
 
 ## Specifications
 - Operating Voltage: 3V - 5V DC
@@ -50,7 +50,7 @@ The TCS3200 color sensor module is a versatile color sensing device capable of d
 7. GND: Ground
 
 ## Usage
-1. Connect the sensor to your microcontroller or development board using jumper wires.
+1. Connect the sensor to your microcontroller.
 2. Apply 3V - 5V power supply to VCC and connect GND to the ground.
 3. Configure the output frequency scaling and photodiode type selection using pins S0 - S3.
 4. Read the output frequency from pin OUT to determine the detected color.
