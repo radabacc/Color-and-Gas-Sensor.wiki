@@ -25,7 +25,7 @@ The MQ-3 alcohol sensor is a semiconductor sensor that detects the presence of a
 
 ## Resources
 - [Datasheet](https://www.sparkfun.com/datasheets/Sensors/MQ-3.pdf)
-- [YouTube Video]()
+- [YouTube Video](https://youtu.be/h3aOxKe7-kY)
 
 # TCS3200 Color Sensor Module
 
