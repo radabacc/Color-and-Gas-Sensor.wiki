@@ -25,3 +25,35 @@ The MQ-3 alcohol sensor is a semiconductor sensor that detects the presence of a
 
 ## Resources
 - [Datasheet](https://www.sparkfun.com/datasheets/Sensors/MQ-3.pdf)
+
+# TCS3200 Color Sensor Module
+
+## Introduction
+The TCS3200 color sensor module is a versatile color sensing device capable of detecting a wide range of colors. It is commonly used in color detection, sorting, and identification applications.
+
+
+## Problems
+-
+
+## Specifications
+- Operating Voltage: 3V - 5V DC
+- Operating Temperature: -40°C to +85°C
+- Detection Range: Full spectrum RGB
+
+## Pinout
+1. S0: Output frequency scaling selection input
+2. S1: Output frequency scaling selection input
+3. S2: Photodiode type selection input
+4. S3: Photodiode type selection input
+5. OUT: Output frequency
+6. VCC: 3V - 5V DC
+7. GND: Ground
+
+## Usage
+1. Connect the sensor to your microcontroller or development board using jumper wires.
+2. Apply 3V - 5V power supply to VCC and connect GND to the ground.
+3. Configure the output frequency scaling and photodiode type selection using pins S0 - S3.
+4. Read the output frequency from pin OUT to determine the detected color.
+
+## Resources
+- [Datasheet](https://www.openimpulse.com/blog/wp-content/uploads/wpsc/downloadables/TCS3200-Datasheet.pdf)
