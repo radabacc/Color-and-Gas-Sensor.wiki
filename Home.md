@@ -61,4 +61,4 @@ The TCS3200 color sensor module is a color sensing device capable of detecting a
 ## Resources
 - [Datasheet](https://www.openimpulse.com/blog/wp-content/uploads/wpsc/downloadables/TCS3200-Datasheet.pdf)
 - [YouTube Video](https://youtu.be/p-V2-cAWb7g)
-- [Wiring Diagram]()
+- [Wiring Diagram](https://github.com/radabacc/Color-and-Gas-Sensor/blob/main/colorSensorFritzing.jpg)
