@@ -21,7 +21,7 @@ The MQ-3 alcohol sensor is a semiconductor sensor that detects the presence of a
 ## Usage
 1. Connect the sensor to your microcontroller or development board using jumper wires.
 2. Apply 5V power supply to VCC and connect GND to the ground.
-3. Read analog output from pin A0 to measure alcohol concentration in the air
+3. Read analog output from pin A0 to determine if the value is above my threshold, turn on LED if above threshold. 
 
 ## Resources
 - [Datasheet](https://www.sparkfun.com/datasheets/Sensors/MQ-3.pdf)
@@ -53,7 +53,8 @@ The TCS3200 color sensor module is a color sensing device capable of detecting a
 1. Connect the sensor to your microcontroller.
 2. Apply 3V - 5V power supply to VCC and connect GND to the ground.
 3. Configure the output frequency scaling and photodiode type selection using pins S0 - S3.
-4. Read the output frequency from pin OUT to determine the detected color.
+4. Read the output frequency from pin OUT to determine which of the three LED's(Red, Green, Blue) are the more dominant color and then turn them on. 
 
 ## Resources
 - [Datasheet](https://www.openimpulse.com/blog/wp-content/uploads/wpsc/downloadables/TCS3200-Datasheet.pdf)
+- [YouTube Video]()
