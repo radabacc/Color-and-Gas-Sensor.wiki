@@ -34,7 +34,8 @@ The TCS3200 color sensor module is a color sensing device capable of detecting a
 
 ## Problems
 - Red light is much more dominant than the other two colors, so to balance this out I had to crate threshold values for each color specifically. 
-- To find these values I tested multiple ranges to pinpoint the value for normal room light so all three of the LED's were off in normal room light. 
+- To find these values I tested multiple ranges to pinpoint the value for normal room light so all three of the LED's were off in normal room light.
+- To make sure I had the correct threshold values I implemented it in the Arduino IDE due to the easy use of the serial monitor to check the values.  
 
 ## Specifications
 - Operating Voltage: 3V - 5V DC
